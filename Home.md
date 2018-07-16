@@ -1,6 +1,6 @@
 Welcome to the wechaty-puppet-padchat wiki!
 
-## 11. How to run a new wecahty-puppet-padchat.
+## 1. How to run a new wecahty-puppet-padchat.
 
 ### NPM
 
