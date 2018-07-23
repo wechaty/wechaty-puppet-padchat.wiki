@@ -6,7 +6,8 @@ Welcome to the wechaty-puppet-padchat wiki!
 
 #### 1. Install
 ```shell
-npm install wechaty@next
+npm install wechaty
+npm install wechaty-puppet-padchat
 ```
 
 #### 2. Run
@@ -16,7 +17,7 @@ npm install wechaty@next
 
 #### 3. Start Command
 ```shell
-WECHATY_PUPPET_PADCHAT_TOKEN=your_padchat_token WECHATY_PUPPET=wechaty-puppet-padchat node examples/ding-dong-bot.js
+WECHATY_PUPPET_PADCHAT_TOKEN=your_padchat_token WECHATY_PUPPET=padchat node examples/ding-dong-bot.js
 
 ```
 
