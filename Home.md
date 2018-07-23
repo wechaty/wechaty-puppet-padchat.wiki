@@ -37,7 +37,7 @@ docker pull zixia/wechaty:latest
 #### 3. Start Command
 
 ```shell
-docker run -t -i  -e WECHATY_PUPPET="wechaty-puppet-padchat" -e WECHATY_PUPPET_PADCHAT_TOKEN="your token"  --volume="$(pwd)":/bot --name=wechaty zixia/wechaty:latest examples/ding-dong-bot.ts
+docker run -t -i  -e WECHATY_PUPPET="padchat" -e WECHATY_PUPPET_PADCHAT_TOKEN="your token"  --volume="$(pwd)":/bot --name=wechaty zixia/wechaty:latest examples/ding-dong-bot.ts
 ```
 
 Related issue:
