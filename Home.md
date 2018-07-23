@@ -16,7 +16,7 @@ npm install wechaty@next
 
 #### 3. Start Command
 ```shell
-WECHATY_PUPPET_PADCHAT_TOKEN=your_padchat_token WECHATY_PUPPET=padchat node examples/ding-dong-bot.js
+WECHATY_PUPPET_PADCHAT_TOKEN=your_padchat_token WECHATY_PUPPET=wechaty-puppet-padchat node examples/ding-dong-bot.js
 
 ```
 
