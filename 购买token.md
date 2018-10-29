@@ -14,7 +14,9 @@ puppet-padchat的token，代表您能使用一个微信账号稳定接入微信�
 
 ## 3. 如何购买token
 
-请加微信 `13141321843` 并回复 `puppet-padchat-token` 进行购买
+![请加微信 13141321843](https://user-images.githubusercontent.com/6419514/47663278-96d82780-dbd7-11e8-916d-631c139f0a97.GIF)
+
+
 
 ## 4. 关于价格
 
