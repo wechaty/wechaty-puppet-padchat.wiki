@@ -12,7 +12,7 @@ While, we have to pay more for server, and the fee is charged to ensure the basi
 
 ## 3. How to buy token
 
-Add wechat `13141321843` and reply `puppet-padchat-token` to buy the token
+![请加微信 13141321843](https://user-images.githubusercontent.com/6419514/47663278-96d82780-dbd7-11e8-916d-631c139f0a97.GIF)
 
 ## 4. Price
 200 RMB/month/wechat 
