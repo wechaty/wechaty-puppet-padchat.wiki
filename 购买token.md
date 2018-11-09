@@ -12,7 +12,7 @@
 
 puppet-padchat的token，代表您能使用一个微信账号稳定接入微信服务，在后台会有独立的服务器启动并维护这个连接。
 
-## 3. 如何购买token
+## 3. 如何获取token
 
 ![请加微信 13141321843](https://user-images.githubusercontent.com/6419514/47663278-96d82780-dbd7-11e8-916d-631c139f0a97.GIF)
 
