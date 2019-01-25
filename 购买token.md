@@ -10,7 +10,7 @@
 
 > 这里提示一下，如果你是刚刚入门的程序员，或者你希望拿到一个开箱即用的产品，这个token 并不适合你，建议前往 http://service.botorange.com/signup 购买无需开发的产品，也欢迎联系我们增强我们的产品，产品限时免费体验中！
 
-更多详情，请参考官网: https://www.botorange.com/
+> 更多详情，请参考官网: https://www.botorange.com/
 
 ## 2. token 代表什么
 
