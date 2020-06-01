@@ -1,1 +1,1 @@
-购买token
+已归档，详细内容点击[Everything about Wechaty](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)
